@@ -1,0 +1,61 @@
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: #ffffff;   /* ← white */
+  color: #111827;        /* neutral-900 */
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+/* ---- Plain CSS (no @apply) to avoid Tailwind layer/order errors ---- */
+:root {
+  --card-radius: 1rem;
+}
+
+/* soft shadow utility */
+.shadow-soft {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* component-style classes */
+.vhc-card {
+  background: #fff;
+  border-radius: 1rem;       /* ~ rounded-2xl */
+  padding: 1rem;             /* ~ p-4 */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.vhc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;               /* ~ gap-2 */
+  padding: 0.5rem 1rem;      /* ~ px-4 py-2 */
+  border-top-left-radius: 0.75rem;  /* ~ rounded-t-xl */
+  border-top-right-radius: 0.75rem;
+}
+
+.vhc-pill.active {
+  color: #000;               /* ~ text-black */
+  border-bottom: 2px solid #ef4444; /* ~ border-red-500 */
+}
+
+.vhc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem;             /* ~ px-4 py-4 */
+  background: #fff;
+  border-radius: 1rem;       /* ~ rounded-2xl */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.vhc-badge {
+  font-size: 0.75rem;        /* ~ text-xs */
+  font-weight: 500;          /* ~ font-medium */
+  color: #6b7280;            /* gray-500 */
+  text-transform: uppercase;
+  letter-spacing: 0.05em;    /* ~ tracking-wider */
+}
+
+.extra-gap {
+  margin-top: 15rem;
+}

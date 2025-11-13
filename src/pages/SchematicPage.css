@@ -1,0 +1,52 @@
+/* SchematicPage.css */
+
+/* existing styles... */
+
+.full-screen-camera-view {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.full-screen-camera-view video {
+    width: 100%;
+    height: 100%;
+    /* Change from 'contain' to 'cover' to remove black bars */
+    object-fit: cover; 
+}
+
+.full-screen-controls {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1001;
+}
+
+/* This is already using object-fit: cover, which is good for full-screen */
+.full-screen-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 70vw;
+    height: 70vh; 
+    object-fit: cover;
+    z-index: 9999;
+}
+ 
+/* 📱 Tablet & smaller (≤1024px) */
+@media (max-width: 1024px) {
+    .full-screen-video {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+    }
+}
